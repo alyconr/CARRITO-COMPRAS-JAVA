@@ -1,0 +1,51 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "Ulc2Y_7589rW7_CdpqO6r",
+      "type": "text",
+      "x": 305,
+      "y": 99,
+      "width": 632.6396484375,
+      "height": 500,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 1358629064,
+      "version": 634,
+      "versionNonce": 679298437,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1773171907345,
+      "link": null,
+      "locked": false,
+      "text": "CARRITO DE COMPRAS\n\n* sIMULAR UN ATIENDA DONDE SE CREAN PRODUCTOS Y SE\nCALCULA EL TOTAL DE UNA COMPRA.\n\nREQUSITOS:\n\n- Clase producto : nombre, precio, stock\n- constructor completo\n- getPrecio(), getNombre, getStock()\n- Metodo vender( cantidad)\n  - si cantidad <=0  error\n  - si cantidad > stock error\n  - si no, descontar stock\n\n- Clase Carrito con:\n  - productos []\n - METODO agregarProducto(producto)\n- Metodo total() que sume precios\n- listar() que muestyre cada producto",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "CARRITO DE COMPRAS\n\n* sIMULAR UN ATIENDA DONDE SE CREAN PRODUCTOS Y SE\nCALCULA EL TOTAL DE UNA COMPRA.\n\nREQUSITOS:\n\n- Clase producto : nombre, precio, stock\n- constructor completo\n- getPrecio(), getNombre, getStock()\n- Metodo vender( cantidad)\n  - si cantidad <=0  error\n  - si cantidad > stock error\n  - si no, descontar stock\n\n- Clase Carrito con:\n  - productos []\n - METODO agregarProducto(producto)\n- Metodo total() que sume precios\n- listar() que muestyre cada producto",
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
